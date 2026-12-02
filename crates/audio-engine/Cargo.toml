@@ -1,0 +1,15 @@
+[package]
+name = "pocketmic-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+nnnoiseless = { version = "=0.5.1", default-features = false }
+opus = "=0.4.0"
+rtrb = "=0.3.6"
+
+[target.'cfg(windows)'.dependencies]
+cpal = "=0.17.1"

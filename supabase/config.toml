@@ -1,0 +1,19 @@
+project_id = "pocketmic"
+
+[api]
+enabled = true
+
+[db]
+major_version = 17
+
+[realtime]
+enabled = true
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+enable_anonymous_sign_ins = true
+jwt_expiry = 3600
+
+[auth.rate_limit]
+anonymous_users = 20

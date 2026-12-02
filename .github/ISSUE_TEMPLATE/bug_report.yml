@@ -1,0 +1,33 @@
+name: Bug report / الإبلاغ عن مشكلة
+description: Report a reproducible PocketMic issue without credentials or recordings.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "For security issues, use the repository's Security page. Do not post keys, pairing tokens, SDP, recordings, or device serial numbers."
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Connection mode
+      options: [Phomic USB, Browser WebRTC, Phomic Wi-Fi (experimental), Phomic Bluetooth LE (experimental), Virtual cable / desktop UI]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: PocketMic release, Windows version, and phone/app version when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps, expected result, and actual result
+      description: Include transport state and sanitized error text. Distinguish what was tested from what is assumed.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence
+      description: Optional screenshot or relevant diagnostics. Remove credentials and personal information.

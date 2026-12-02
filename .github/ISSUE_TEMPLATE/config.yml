@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup and USB troubleshooting
+    url: https://github.com/WLEEDCOED/PocketMic/blob/main/docs/PHOMIC.md
+    about: Check prerequisites and real transport states first.
+  - name: Security reporting
+    url: https://github.com/WLEEDCOED/PocketMic/security/policy
+    about: Report security issues privately; do not publish credentials in issues.

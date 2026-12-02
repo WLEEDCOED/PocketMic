@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse"><stop stop-color="#101D25"/><stop offset="1" stop-color="#080E14"/></linearGradient>
+    <linearGradient id="glow" x1="780" y1="110" x2="1160" y2="540" gradientUnits="userSpaceOnUse"><stop stop-color="#63E5AC" stop-opacity=".17"/><stop offset="1" stop-color="#63E5AC" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#A3C7BB" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect width="1280" height="640" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="640" rx="28" fill="url(#grid)"/>
+  <circle cx="1010" cy="320" r="268" fill="url(#glow)"/>
+  <rect x="72" y="64" width="54" height="54" rx="15" fill="#183D31"/>
+  <rect x="94" y="76" width="10" height="21" rx="5" fill="#63E5AC"/>
+  <path d="M87 90v4a12 12 0 0024 0v-4m-12 16v7m-6 0h12" stroke="#63E5AC" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="143" y="100" fill="#F1F7F5" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700">PocketMic</text>
+  <text x="74" y="213" fill="#63E5AC" font-family="Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="3">RUST AUDIO ENGINE · WINDOWS</text>
+  <text x="70" y="302" fill="#F2F7F5" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Your phone.</text>
+  <text x="70" y="392" fill="#F2F7F5" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Your microphone.</text>
+  <text x="75" y="447" fill="#A4B8B4" font-family="Segoe UI,Arial,sans-serif" font-size="23">USB for iPhone. Browser audio over WebRTC.</text>
+  <rect x="74" y="496" width="130" height="36" rx="18" fill="#19382E" stroke="#2F624F"/>
+  <text x="99" y="520" fill="#80E5B8" font-family="Segoe UI,Arial,sans-serif" font-size="15">Open source</text>
+  <rect x="216" y="496" width="155" height="36" rx="18" fill="#121F27" stroke="#293D45"/>
+  <text x="239" y="520" fill="#BDC9C7" font-family="Segoe UI,Arial,sans-serif" font-size="15">Local processing</text>
+  <rect x="383" y="496" width="124" height="36" rx="18" fill="#121F27" stroke="#293D45"/>
+  <text x="407" y="520" fill="#BDC9C7" font-family="Segoe UI,Arial,sans-serif" font-size="15">MIT license</text>
+  <g transform="translate(850 144)">
+    <rect width="184" height="318" rx="33" fill="#0C151C" stroke="#406358" stroke-width="2"/>
+    <rect x="10" y="10" width="164" height="298" rx="26" fill="#13251F"/>
+    <rect x="61" y="19" width="62" height="7" rx="3.5" fill="#3A5D4E"/>
+    <rect x="75" y="89" width="34" height="70" rx="17" fill="#63E5AC"/>
+    <path d="M57 140v9a35 35 0 0070 0v-9m-35 45v29m-18 0h36" stroke="#63E5AC" stroke-width="5" stroke-linecap="round"/>
+    <path d="M32 245h20l7-16 10 32 10-47 12 64 10-46 10 23 8-10h33" stroke="#63E5AC" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M92 318v24q0 18 18 18h99" stroke="#63E5AC" stroke-width="4" stroke-linecap="round"/>
+    <rect x="201" y="346" width="27" height="28" rx="7" fill="#19382E" stroke="#63E5AC" stroke-width="2"/>
+    <path d="M228 354h10m-10 12h10" stroke="#63E5AC" stroke-width="2"/>
+  </g>
+  <text x="75" y="595" fill="#6E8882" font-family="Segoe UI,Arial,sans-serif" font-size="15">WLEEDCOED / PocketMic</text>
+  <text x="1205" y="595" text-anchor="end" fill="#6E8882" font-family="Segoe UI,Arial,sans-serif" font-size="15">0.1.0 · Release candidate</text>
+</svg>

@@ -1,0 +1,17 @@
+name: Feature request / اقتراح ميزة
+description: Explain a use case and the behavior that would help.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Suggested behavior
+      description: Include relevant connection mode, offline requirements, and how success could be verified.
+    validations:
+      required: true

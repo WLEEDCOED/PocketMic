@@ -1,0 +1,17 @@
+/.toolchains/
+/target/
+/artifacts/
+/docs/
+/drivers/
+/crates/
+/supabase/
+/assets/
+/scripts/
+/apps/desktop/
+**/node_modules/
+**/.next/
+**/dist/
+**/test-results/
+**/playwright-report/
+**/.env*
+**/*.tsbuildinfo

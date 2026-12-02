@@ -1,0 +1,44 @@
+name: Package Windows
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows-x64:
+    runs-on: windows-latest
+    environment: production
+    env:
+      CMAKE_POLICY_VERSION_MINIMUM: "3.5"
+      POCKETMIC_APP_URL: ${{ vars.POCKETMIC_APP_URL }}
+      POCKETMIC_SUPABASE_URL: ${{ vars.POCKETMIC_SUPABASE_URL }}
+      POCKETMIC_SUPABASE_PUBLISHABLE_KEY: ${{ vars.POCKETMIC_SUPABASE_PUBLISHABLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: pnpm install --frozen-lockfile
+      - shell: pwsh
+        run: |
+          if ($env:POCKETMIC_APP_URL -notmatch '^https://[^/]+/?$' -or
+              $env:POCKETMIC_SUPABASE_URL -notmatch '^https://[^/]+/?$' -or
+              $env:POCKETMIC_SUPABASE_PUBLISHABLE_KEY -notmatch '^sb_publishable_') {
+            throw 'Set the production PocketMic and Supabase public configuration.'
+          }
+          $health = Invoke-RestMethod -Uri "$($env:POCKETMIC_APP_URL.TrimEnd('/'))/api/health" -TimeoutSec 10
+          if (!$health.ready -or $health.turnConfigured) {
+            throw 'The production pairing database must be ready with TURN disabled.'
+          }
+      - run: cargo test --locked --workspace
+      - run: pnpm build:desktop --ci
+      - run: ./scripts/package.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pocketmic-windows-x64
+          path: artifacts/windows/*
+          if-no-files-found: error
+          retention-days: 1
