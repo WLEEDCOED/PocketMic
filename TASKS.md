@@ -8,6 +8,8 @@
 - Preserve the unsigned RC status, known experimental transports, measured-resource scope, and outstanding physical/latency tests. Publish the reviewed Windows binaries with SHA-256 checksums and the full Phomic MIT notice.
 - Use standard runners for public-repository CI. Packaging runs only on manual dispatch with one-day artifact retention; no paid service or higher storage limit is configured.
 - Published the source at `https://github.com/WLEEDCOED/PocketMic`. GitHub's commit API confirms both author and committer resolve to `WLEEDCOED`. Enabled private vulnerability reporting and configured repository description, homepage and topics.
+- Published `v0.1.0-rc.1` as a prerelease authored by `WLEEDCOED`, with EXE, NSIS, MSI, SHA-256 manifest and Phomic MIT notice. All five GitHub asset digests matched local files; downloaded all five assets and verified SHA-256 again. Anonymous HTTP requests returned 200 for the setup installer and repository cover.
+- Configured only the three public desktop build variables in GitHub's `production` environment; no server keys were copied. Fixed Supabase setup rate limiting by pinning the locally used CLI version and supplying the workflow's ephemeral GitHub token. The corrected web and hosted local-Supabase CI jobs passed; Windows and Rust audit completion is tracked with the workflow run.
 
 ## USB follow-up — 2 December 2026
 
