@@ -7,6 +7,7 @@
 - Checked local documentation/image targets and scanned publication candidates for credential patterns. Build directories, installed tools, `.env` files and provider metadata are ignored; the only initial credential-pattern match was an explicitly synthetic readiness-test fixture.
 - Preserve the unsigned RC status, known experimental transports, measured-resource scope, and outstanding physical/latency tests. Publish the reviewed Windows binaries with SHA-256 checksums and the full Phomic MIT notice.
 - Use standard runners for public-repository CI. Packaging runs only on manual dispatch with one-day artifact retention; no paid service or higher storage limit is configured.
+- Published the source at `https://github.com/WLEEDCOED/PocketMic`. GitHub's commit API confirms both author and committer resolve to `WLEEDCOED`. Enabled private vulnerability reporting and configured repository description, homepage and topics.
 
 ## USB follow-up — 2 December 2026
 

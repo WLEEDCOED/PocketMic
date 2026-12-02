@@ -1,6 +1,6 @@
 # Security
 
-Report suspected vulnerabilities privately to the PocketMic operator. When a public GitHub repository is available, use its private vulnerability reporting feature if enabled. Include the version, affected component, and sanitized evidence. Keep pairing tokens, access tokens, SDP, private addresses, and recordings out of reports.
+Report suspected vulnerabilities using [GitHub private vulnerability reporting](https://github.com/WLEEDCOED/PocketMic/security/advisories/new), which is enabled for this repository. Include the version, affected component, and sanitized evidence. Keep pairing tokens, access tokens, SDP, private addresses, and recordings out of reports.
 
 ## Trust boundaries
 
