@@ -1,0 +1,7 @@
+[advisories]
+# Cargo.lock uses curve25519-dalek 4.1.3. This advisory affects its NIGHTLY
+# AVX-512 backend; our supported builds and CI use stable Rust. RustSec lists
+# stable compilation as a workaround for 4.0.0–4.1.3. Reassess this exception
+# when changing the locked dalek version or supporting another toolchain.
+# https://rustsec.org/advisories/RUSTSEC-2026-0620.html
+ignore = ["RUSTSEC-2026-0620"]
